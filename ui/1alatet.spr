@@ -1,0 +1,5 @@
+Bmp = "ui/1alatet.bmp"
+BmpFlags = 0
+DefFlags = ALPHA_PIXEL
+DefPhase = 0
+

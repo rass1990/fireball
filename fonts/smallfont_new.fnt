@@ -1,0 +1,5 @@
+Chars = "fonts/smallfont_new.dat"
+Sprite = "fonts/smallfont_new.spr"
+Mode = MAGENTA
+CharDist = 0
+

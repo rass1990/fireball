@@ -1,0 +1,6 @@
+Bmp = "squash/bricks.bmp"
+BmpFlags = 0
+DefFlags = GRAB_CENTER | ALPHA_PIXEL
+DefPhase = 0
+Stripes = 11
+

@@ -1,0 +1,5 @@
+Bmp = "squash/bat2.bmp"
+BmpFlags = 0
+DefFlags = ALPHA_PIXEL | GRAB_VCENTER | GRAB_RIGHT
+DefPhase = 0
+Stripes = 15

@@ -1,0 +1,6 @@
+Bmp = "title/loading1.bmp"
+BmpFlags = 0
+DefFlags = ALPHA_LAYER
+DefPhase = 0
+
+

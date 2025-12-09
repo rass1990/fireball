@@ -1,0 +1,5 @@
+Chars = "fonts/highfont.dat"
+Sprite = "fonts/highfont.spr"
+Mode = MAGENTA
+CharDist = 1
+

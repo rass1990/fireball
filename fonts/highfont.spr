@@ -1,0 +1,6 @@
+Bmp = "fonts/highfont.bmp"
+BmpFlags = 0
+DefFlags = TRANS_COLOR
+DefPhase = 0
+Stripes = 13
+

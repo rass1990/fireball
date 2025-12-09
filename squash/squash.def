@@ -1,0 +1,21 @@
+<PAGE NAME="LEVEL" ALIGN=LEFT FONT=scorefont>
+<TEXT TITLE="0" ALIGN=CENTER Y=192>
+<TEXT TITLE="AAAAA" font="lives_font" y=0 x=1>
+<BITMAP SPR="squash/fblevel.spr" x=42 y=54>
+<BITMAP SPR="squash/fblevel1.spr" x=45 y=66 PAGE="*PLAY1">
+<BITMAP SPR="squash/fblevel2.spr" x=45 y=86 PAGE="*PLAY2">
+<BITMAP SPR="squash/fblevel3.spr" x=45 y=106 PAGE="*PLAY3">
+
+<PAGE NAME="PLAY" ALIGN=LEFT FONT=scorefont>
+<TEXT TITLE="0" ALIGN=CENTER Y=192>
+<TEXT TITLE="AAAAA" font="lives_font" x=1 y=0>
+<BITMAP SPR="gamemenu/btn_exit.spr" page="*EXIT" x=135 y=190 HOTKEY=2>
+<BITMAP SPR="gamemenu/btn_pause.spr" page="*PAUSE" x=8 y=190 HOTKEY=1>
+
+<PAGE NAME="MENU" ALIGN=LEFT FONT=scorefont>
+<TEXT TITLE="0" ALIGN=CENTER Y=192>
+<TEXT TITLE="AAAAA" font="lives_font" x=1 y=0>
+<BITMAP SPR="gamemenu/btn_exit.spr" page="*EXIT" x=135 y=190 HOTKEY=2>
+<BITMAP SPR="gamemenu/btn_resume.spr" page="*PAUSE" x=8 y=190 HOTKEY=1>
+
+

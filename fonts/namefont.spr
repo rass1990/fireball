@@ -1,0 +1,4 @@
+Bmp = "fonts/namefont.bmp"
+BmpFlags = 0
+DefFlags = ALPHA_PIXEL
+DefPhase = 0

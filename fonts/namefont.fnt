@@ -1,0 +1,5 @@
+Chars = "fonts/namefont.dat"
+Sprite = "fonts/namefont.spr"
+Mode = ALPHA
+CharDist = 0
+

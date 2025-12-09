@@ -1,0 +1,20 @@
+Bmp = "squash/spec.bmp"
+BmpFlags = 0
+DefFlags = GRAB_CENTER | ALPHA_PIXEL
+DefPhase = 0
+Stripes = 13
+Animation = "speedup", 1, "A"
+Animation = "slow", 1, "B"
+Animation = "gravity", 1, "C"
+Animation = "central", 1, "D"
+Animation = "crazy", 1, "E"
+Animation = "grow", 1, "F"
+Animation = "shrink", 1, "G"
+Animation = "shooting", 1, "H"
+Animation = "combo", 1, "I"
+Animation = "ball", 1, "J"
+Animation = "invisible", 1, "K"
+Animation = "fireball", 1, "L"
+Animation = "clear", 1, "M"
+Animation = "sticky", 1, "N"
+

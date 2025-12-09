@@ -1,0 +1,5 @@
+Chars = "fonts/scorefont.dat"
+Sprite = "fonts/scorefont.spr"
+Mode = ALPHA
+CharDist = 0
+

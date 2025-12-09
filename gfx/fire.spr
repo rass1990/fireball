@@ -1,0 +1,5 @@
+Bmp = "gfx/fire.bmp"
+BmpFlags = 0
+DefFlags = GRAB_CENTER | BLT_LIGHTEN | ALPHA_LAYER
+DefPhase = 0
+Stripes = 30

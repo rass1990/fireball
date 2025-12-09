@@ -1,0 +1,8 @@
+Bmp = "gfx/sparks.bmp"
+BmpFlags = 0
+DefFlags = BLT_LIGHTEN | GRAB_CENTER
+DefPhase = 0
+Stripes = 14
+Animation = "Anim", 2, "CDEFG"
+
+

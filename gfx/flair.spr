@@ -1,0 +1,8 @@
+Bmp = "gfx/flair_lighten.bmp"
+BmpFlags = 0
+DefFlags = BLT_LIGHTEN | GRAB_CENTER
+DefPhase = 0
+Stripes = 70
+Animation = "Flair", 1, "ABCDEFG", "", ""
+
+

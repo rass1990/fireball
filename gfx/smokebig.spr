@@ -1,0 +1,8 @@
+Bmp = "gfx/smokebig.bmp"
+BmpFlags = 0
+DefFlags = GRAB_CENTER | BLT_LIGHTEN
+DefPhase = 0
+Stripes = 20
+Animation = "Anim", 1, "ABCDEF", "", ""
+
+

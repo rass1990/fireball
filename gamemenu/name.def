@@ -1,0 +1,6 @@
+<PAGE NAME="MENU" IMG="GAMEMENU/GAMEMENU2.BMP" ALIGN=left FONT=namefont>
+<BITMAP SPR="gamemenu/enter.spr"  x=14 y=44>
+<BITMAP SPR="gamemenu/textfield.spr"  x=18 y=119>
+<TEXT TITLE="" OBJNAME=NAME x=25 y=124>
+<BITMAP SPR="gamemenu/btn_start.spr"  x=10 y=190>
+<text title="EXIT" x=166 y=190 align=right>

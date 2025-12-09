@@ -1,0 +1,9 @@
+Bmp = "gfx/flair.bmp"
+BmpFlags = 0
+DefFlags = ALPHA_PIXEL | GRAB_CENTER | RZ_ZOOMED
+DefPhase = 0
+Stripes = 70
+Zoom = 400
+Animation = "Anim", 2, "CDEFG"
+
+

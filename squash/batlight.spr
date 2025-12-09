@@ -1,0 +1,5 @@
+Bmp = "squash/batlight.bmp"
+BmpFlags = 0
+DefFlags = ALPHA_PIXEL | ALPHA_LAYER | GRAB_CENTER
+DefPhase = 0
+

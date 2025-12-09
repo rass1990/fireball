@@ -1,0 +1,6 @@
+Bmp = "title/tit_demoexit.bmp"
+BmpFlags = 0
+DefFlags = ALPHA_LAYER
+DefPhase = 0
+
+

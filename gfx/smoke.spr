@@ -1,0 +1,8 @@
+Bmp = "gfx/smoke.bmp"
+BmpFlags = 0
+DefFlags = ALPHA_PIXEL | GRAB_CENTER
+DefPhase = 0
+Stripes = 10
+Animation = "Anim", 1, "ABCDEFGH", "", ""
+
+

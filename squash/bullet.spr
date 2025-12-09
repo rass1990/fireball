@@ -1,0 +1,5 @@
+Bmp = "squash/bullet.bmp"
+BmpFlags = 0
+DefFlags = BLT_LIGHTEN | GRAB_CENTER
+DefPhase = 0
+

@@ -1,0 +1,8 @@
+Bmp = "gfx/smokebig2.bmp"
+BmpFlags = 0
+DefFlags = ALPHA_PIXEL | GRAB_CENTER | ALPHA_LAYER
+DefPhase = 0
+Stripes = 20
+Animation = "Anim", 7, "ABCDEFFGGHHHH", "", ""
+
+

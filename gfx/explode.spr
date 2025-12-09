@@ -1,0 +1,9 @@
+Bmp = "gfx/explode.bmp"
+BmpFlags = 0
+DefFlags = ALPHA_PIXEL | GRAB_CENTER | RZ_ZOOMED | ALPHA_LAYER
+DefPhase = 0
+Stripes = 52
+DefAlpha = 24
+Animation = "Anim", 3, "ABCDEF", "", ""
+
+

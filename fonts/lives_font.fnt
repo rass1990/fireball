@@ -1,0 +1,5 @@
+Chars = "fonts/lives_font.dat"
+Sprite = "fonts/lives_font.spr"
+Mode = ALPHA
+CharDist = 1
+

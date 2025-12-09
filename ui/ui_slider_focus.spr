@@ -1,0 +1,6 @@
+Bmp = "ui/ui_slider_focus.bmp"
+BmpFlags = 0
+DefFlags = ALPHA_PIXEL
+DefPhase = 0
+
+

@@ -1,0 +1,96 @@
+<PAGE NAME="MENU" IMG="GAMEMENU/GAMEMENU.BMP" ALIGN=LEFT FONT=highfont>
+<BITMAP SPR="gamemenu/btn_top5.spr" page="HIGHSCORE" x=61 y=75>
+<BITMAP SPR="gamemenu/btn_settings.spr" page="SETTINGS" x=45 y=103>
+<BITMAP SPR="gamemenu/btn_info.spr" page="INFO" x=68 y=132>
+<BITMAP SPR="gamemenu/btn_start.spr" page="*START" y=190 x=10 hotkey=1>
+<BITMAP SPR="gamemenu/btn_exit.spr" page="*EXIT" HOTKEY=2 x=166 align=right y=190 >
+
+<PAGE NAME="HIGHSCORE" IMG="GAMEMENU/GAMEMENU2.BMP" ALIGN=LEFT FONT=highfont>
+<TEXT TITLE="Peter" x=15 y=75>
+<TEXT TITLE="Peter" x=15 y=95>
+<TEXT TITLE="Peter" x=15 y=115>
+<TEXT TITLE="Peter" x=15 y=135>
+<TEXT TITLE="Peter" x=15 y=155>
+<TEXT TITLE="1" x=160 y=75 WIDTH=120 ALIGN=RIGHT>
+<TEXT TITLE="1" x=160 y=95 WIDTH=120 ALIGN=RIGHT>
+<TEXT TITLE="1" x=160 y=115 WIDTH=120 ALIGN=RIGHT>
+<TEXT TITLE="1" x=160 y=135 WIDTH=120 ALIGN=RIGHT>
+<TEXT TITLE="1" x=160 y=155 WIDTH=120 ALIGN=RIGHT>
+<BITMAP SPR="gamemenu/title_topfive.spr" x=5 y=6>
+<BITMAP SPR="gamemenu/btn_back.spr" page="MENU" x=10 y=190 HOTKEY=1>
+
+<PAGE NAME="INFO" IMG="GAMEMENU/GAMEMENU2.BMP" ALIGN=LEFT FONT=smallfont_new>
+<BITMAP SPR="gamemenu/title_info.spr"  x=5 y=3>
+<TEXT TITLE="In the year 30X7, Tom Tulkit makes his living in spaceship maintenance. His job is getting rid of space barnacles that collect outside of spaceships' hulls. These barnacles will slow down a spaceship and eventually start to eat away the hull. " x=6 y=35 width=166>
+<BITMAP SPR="gamemenu/btn_back.spr" page="MENU" x=10 y=190 HOTKEY=1>
+<BITMAP SPR="gamemenu/btn_next.spr" page="INFO2" x=166 align=right y=190 HOTKEY=2>
+
+<PAGE NAME="INFO2" IMG="GAMEMENU/GAMEMENU2.BMP" ALIGN=LEFT FONT=smallfont_new>
+<BITMAP SPR="gamemenu/title_info.spr"  x=5 y=3>
+<TEXT TITLE="However, the equipment to do this is very expensive, especially the main weapon for cleaning, the ball. Help Tom rake in some real space dough, and get rid of those nasty barnacles! The first thing one must have and know how to use is the Barnacle Duster. " x=6 y=35 width=166>
+<BITMAP SPR="gamemenu/btn_back.spr" page="MENU" x=10 y=190 HOTKEY=1>
+<BITMAP SPR="gamemenu/btn_next.spr" page="INFO3" x=166 align=right y=190 HOTKEY=2>
+
+<PAGE NAME="INFO3" IMG="GAMEMENU/GAMEMENU2.BMP" ALIGN=LEFT FONT=smallfont_new>
+<BITMAP SPR="gamemenu/title_info.spr"  x=5 y=3>
+<TEXT TITLE="This is the paddle that you will use to aim your ball and rebound it off of Barnacles. To control it, you can use the directional pad. Balls are very essential, yet very expensive pieces of equipment.Therefore, I only start with about 5 balls on hand. " x=6 y=35 width=166>
+<BITMAP SPR="gamemenu/btn_back.spr" page="MENU" x=10 y=190 HOTKEY=1>
+<BITMAP SPR="gamemenu/btn_next.spr" page="INFO4" x=166 align=right y=190 HOTKEY=2>
+
+<PAGE NAME="INFO4" IMG="GAMEMENU/GAMEMENU2.BMP" ALIGN=LEFT FONT=smallfont_new>
+<BITMAP SPR="gamemenu/title_info.spr"  x=5 y=3>
+<TEXT TITLE="However, during the process of Barnacle Cleaning, it is possible to purchase new balls once you earn enough to cover the costs. Your ship has been set up to automatically purchase a new one and have it delivered once you reach this amount. " x=6 y=35 width=166>
+<BITMAP SPR="gamemenu/btn_back.spr" page="MENU" x=10 y=190 HOTKEY=1>
+<BITMAP SPR="gamemenu/btn_next.spr" page="INFO5" x=166 align=right y=190 HOTKEY=2>
+
+<PAGE NAME="INFO5" IMG="GAMEMENU/GAMEMENU2.BMP" ALIGN=LEFT FONT=smallfont_new>
+<BITMAP SPR="gamemenu/title_info.spr"  x=5 y=3>
+<TEXT TITLE="It should be noted that certain Space Barnacles contain special powerups which will have various effects on your ball or your Barnacle Duster. " x=6 y=35 width=166>
+<BITMAP SPR="gamemenu/btn_back.spr" page="MENU" x=10 y=190 HOTKEY=1>
+<BITMAP SPR="gamemenu/btn_next.spr" page="INFO6" x=166 align=right y=190 HOTKEY=2>
+
+<PAGE NAME="INFO6" IMG="GAMEMENU/GAMEMENU2.BMP" ALIGN=LEFT FONT=smallfont_new>
+<BITMAP SPR="gamemenu/title_info.spr"  x=5 y=3>
+<TEXT TITLE="Common Powerups that I have encountered while cleaning: " x=6 y=35 width=166>
+<TEXT TITLE="GROW" font=scorefont>
+<TEXT TITLE="This will increase the length of your Duster, very handy." x=6 width=166>
+<TEXT TITLE="SPEED UP"  font=scorefont>
+<TEXT TITLE="This increases the speed of your ball, very nice if you're ina hurry." x=6 width=166>
+<BITMAP SPR="gamemenu/btn_back.spr" page="MENU" x=10 y=190 HOTKEY=1>
+<BITMAP SPR="gamemenu/btn_next.spr" page="INFO7" x=166 align=right y=190 HOTKEY=2>
+
+<PAGE NAME="INFO7" IMG="GAMEMENU/GAMEMENU2.BMP" ALIGN=LEFT FONT=smallfont_new>
+<BITMAP SPR="gamemenu/title_info.spr"  x=5 y=3>
+<TEXT TITLE="SLOW DOWN" font=scorefont>
+<TEXT TITLE="Slows down the velocity of your ball, allowing you to take a little more time on those hard to reach Barnacles." x=6 width=166>
+<TEXT TITLE="LEVITATE"  font=scorefont>
+<TEXT TITLE="This affects the density of your ball, making it lighter." x=6 width=166>
+<BITMAP SPR="gamemenu/btn_back.spr" page="MENU" x=10 y=190 HOTKEY=1>
+<BITMAP SPR="gamemenu/btn_next.spr" page="INFO8" x=166 align=right y=190 HOTKEY=2>
+
+<PAGE NAME="INFO8" IMG="GAMEMENU/GAMEMENU2.BMP" ALIGN=LEFT FONT=smallfont_new>
+<BITMAP SPR="gamemenu/title_info.spr"  x=5 y=3>
+<TEXT TITLE="STICKY BALL" font=scorefont>
+<TEXT TITLE="This will affect the ball, causing it to stick to your duster, which allows you to release it at any time you wish." x=6 width=166>
+<TEXT TITLE="GRAVITY"  font=scorefont>
+<TEXT TITLE="This affects the density of your ball, making it heavier." x=6 width=166>
+<BITMAP SPR="gamemenu/btn_back.spr" page="MENU" x=10 y=190 HOTKEY=1>
+<BITMAP SPR="gamemenu/btn_next.spr" page="INFO9" x=166 align=right y=190 HOTKEY=2>
+
+<PAGE NAME="INFO9" IMG="GAMEMENU/GAMEMENU2.BMP" ALIGN=LEFT FONT=smallfont_new>
+<BITMAP SPR="gamemenu/title_info.spr"  x=5 y=3>
+<TEXT TITLE="EXTRA BALL" font=scorefont>
+<TEXT TITLE="Sometimes Barnacles will have an old ball still jammed in it from an quick cleaning, once you release it, its yours to use! Just remember to be careful out there, and keep an eye on your balls, because once you run out of those, the game is over!" x=6 width=166>
+;<TEXT TITLE=" " x=6 width=166>
+<BITMAP SPR="gamemenu/btn_back.spr" page="MENU" x=10 y=190 HOTKEY=1>
+
+<PAGE NAME="SETTINGS" IMG="GAMEMENU/GAMEMENU2.BMP" ALIGN=LEFT FONT=smallfont_new>
+<BITMAP SPR="gamemenu/title_settings.spr"  x=5 y=3>
+;<BITMAP SPR="ui/1alatet.spr" x=10 y=63>
+;<CHECK TITLE=" SOUND EFFECTS" x=12 y=65 VAR=SOUNDVOL PAGE="*UPDATE">
+<SLIDER SPR="ui/ui_slider.spr" y=63 width=166 ALIGN=CENTER VAR=SOUNDVOL PAGE="*UPDATE" FOCUS="ui/ui_slider_focus.spr">
+<BITMAP SPR="ui/1alatet.spr" x=10 y=88>
+<CHECK TITLE=" FALLING EXTRAS" x=12 y=90 VAR=FBEXTRAS PAGE="*UPDATE">
+<BITMAP SPR="ui/1alatet.spr" x=10 y=113>
+<CHECK TITLE=" VISUAL EFFECTS" x=12 y=115 VAR=FBEFFECTS PAGE="*UPDATE">
+<BITMAP SPR="gamemenu/btn_back.spr" page="MENU" x=10 y=190 HOTKEY=1>

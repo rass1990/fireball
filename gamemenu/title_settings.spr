@@ -1,0 +1,5 @@
+Bmp = "gamemenu/title_settings.bmp"
+BmpFlags = 0
+DefFlags = ALPHA_PIXEL
+DefPhase = 0
+
